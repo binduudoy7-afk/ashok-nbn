@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">i Music</string>
+    <string name="tab_lists">Lists</string>
+    <string name="tab_songs">Songs</string>
+    <string name="tab_artists">Artists</string>
+    <string name="tab_albums">Albums</string>
+    <string name="recently_played">Recently played</string>
+    <string name="recently_added">Recently added</string>
+    <string name="folder_list">Folder list</string>
+    <string name="create_new_song_list">Create a new song list</string>
+    <string name="my_favorites">My favorites</string>
+    <string name="no_lyrics">No lyrics</string>
+    <string name="deepfield_badge">DeepField</string>
+    <string name="search_hint">Search songs, artists, albums</string>
+    <string name="permission_rationale_title">Music Access Required</string>
+    <string name="permission_rationale_body">i Music needs access to your device audio files to scan and play your local music library, and notification permission to show playback controls.</string>
+    <string name="grant_permission">Grant Access</string>
+    <string name="scan_music">Scan music</string>
+    <string name="sleep_timer">Sleep timer</string>
+    <string name="settings_hyperos">Settings</string>
+    <string name="about_app">About</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "i Music",
+  "description": "Vivo Funtouch OS 9 i Music player clone with Media3 playback and Room database",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
